@@ -1,0 +1,104 @@
+/* 전체 레이아웃 가운데 정렬 */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* 검색창 */
+.search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 1px solid #d6cfc4;
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+/* 카테고리 탭 */
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0 16px;
+}
+.tab {
+  padding: 6px 16px;
+  border: 1px solid #d6cfc4;
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+.tab.active {
+  background: #1e3a5f;
+  color: #fff;
+  border-color: #1e3a5f;
+}
+
+/* 책 카드 그리드 */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  margin-top: 12px;
+}
+
+/* 카드 스타일 */
+.card {
+  background: #fff;
+  border: 1px solid #e5e0d8;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.card .author {
+  color: #666;
+  font-size: 14px;
+  margin: 4px 0;
+}
+
+.card .stars {
+  color: #f59e0b;
+  margin: 6px 0;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: 1px solid #d6cfc4;
+  border-radius: 8px;
+  background: #f8f5f0;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.card button:hover {
+  background: #efe9df;
+}
+
+/* BEST 배지 */
+.best {
+  display: inline-block;
+  font-size: 11px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #1e3a5f;
+  color: #fff;
+  margin-left: 6px;
+  vertical-align: 2px;
+}
+
+/* 빈 결과 */
+.empty {
+  color: #999;
+  font-size: 14px;
+  margin-top: 20px;
+}
